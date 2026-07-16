@@ -197,3 +197,12 @@ th.headerCell {
   font-family: Open Sans, Helvetica, Arial, sans-serif;
   margin: 4px;
 }
+
+/*
+Sally's custom stuff
+*/
+
+td:nth-of-type(1)::first-letter {
+	font-size: 0;
+	letter-spacing: -1ch;
+}
